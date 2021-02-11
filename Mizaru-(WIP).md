@@ -1,0 +1,1 @@
+**Note**: Right now, Mizaru is not yet formally specified. Please see the [source code](https://github.com/geph-official/geph4/blob/master/lib/mizaru/src/keypair.rs).
