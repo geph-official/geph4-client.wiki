@@ -1,6 +1,28 @@
 This document will guide you through setting up a *self-hosted, single-server Geph instance*. Although Geph is primarily used in Gephyra OÜ's multiuser, multiserver public service, the core command-line binaries `geph4-client` and `geph4-exit` do support a single-server mode similar to V2Ray, ShadowSocks, and suitable for self-hosting.
 
-# Setting up the server
+# Setting up the server (one-liner wizard)
+
+If you have a server running **Debian 10 or 11,** the easiest way to setup Geph is to use the following one-liner:
+
+(as root):
+```
+$ curl -L https://waa.ai/geph-exit-setup | bash
+```
+
+(otherwise):
+```
+$ curl -L https://waa.ai/geph-exit-setup | sudo bash
+```
+
+If the script successfully runs, then it will print a line that looks like:
+
+```
+[2021-08-19T22:34:12Z INFO  geph4_exit::listen] listening on <PUBLIC_KEY>@<IP_ADDR>:8814
+```
+
+Note the `<PUBLIC_KEY>@<IP_ADDR>:8814` string. You can now skip to the "Connecting to the server" section to connect to your server.
+
+# Setting up the server (manual)
 
 ## Prerequisites
 
@@ -37,10 +59,10 @@ $ geph4-exit --config /etc/geph4-exit.toml
     {
 		...
     }
-[2021-08-15T01:17:30Z INFO  geph4_exit::listen] listening on <PUBLIC_KEY>@[::]:8814
+[2021-08-15T01:17:30Z INFO  geph4_exit::listen] listening on <PUBLIC_KEY>@<IP_ADDR>:8814
 ```
 
-Note the value of `<PUBLIC_KEY>` in the output. It should be a long, hexadecimal string like `e5b02091dbfd46a118a826f1f097e36e40da754a83353cc4612e7e41688d226c`. 
+Note the value of `<PUBLIC_KEY>@<IP_ADDR>:8814>` in the output. This will be the URL of the server that clients will use to connect.
 
 ## Setting up a systemd service
 
