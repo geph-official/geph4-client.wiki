@@ -26,7 +26,7 @@ Note the `<PUBLIC_KEY>@<IP_ADDR>:8814` string. You can now skip to the "Connecti
 
 ## Prerequisites
 
-- A up-to-date Rust toolchain (at least 1.50)
+- An up-to-date Rust toolchain (at least 1.50)
 - A Linux distribution (we recommend Debian)
 
 ## Install geph4-exit
@@ -91,7 +91,7 @@ Then, run `systemctl enable geph4-exit`, `systemctl daemon-reload`, `systemctl s
 On the client machine, install `geph4-client` with Cargo:
 
 ```
-$ cargo install --locked geph4-exit
+$ cargo install --locked geph4-client
 ```
 
 ## Run geph4-client
