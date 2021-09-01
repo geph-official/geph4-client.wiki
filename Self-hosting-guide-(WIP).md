@@ -4,7 +4,7 @@ This document will guide you through setting up a *self-hosted, single-server Ge
 
 # Setting up the server (one-liner wizard)
 
-If you have a server running **Debian 10 or 11,** the easiest way to setup Geph is to use the following one-liner:
+If you have a server running **Debian 10** the easiest way to setup Geph is to use the following one-liner:
 
 (as root):
 ```
