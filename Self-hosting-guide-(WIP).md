@@ -1,3 +1,5 @@
+[中文](https://github.com/geph-official/geph4/wiki/%E8%87%AA%E5%BB%BA%E8%BF%B7%E9%9B%BE%E9%80%9A%E6%95%99%E7%A8%8B)
+
 This document will guide you through setting up a *self-hosted, single-server Geph instance*. Although Geph is primarily used in Gephyra OÜ's multiuser, multiserver public service, the core command-line binaries `geph4-client` and `geph4-exit` do support a single-server mode similar to V2Ray, ShadowSocks, and suitable for self-hosting.
 
 # Setting up the server (one-liner wizard)
