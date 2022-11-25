@@ -30,7 +30,7 @@ The binder issues tickets to the client using a blind-signature scheme. Clients 
 
 Exit nodes, running `geph-exit`, handle actual browsing activity. They are hosted by highly secure providers and maintain an end-to-end encrypted channel with clients. 
 
-Exits, however, have fixed IP addresses and do not run an obfuscated protocol. Thus, for circumvention in countries with sophisticated censorship like China, we can't directly connect to them. That's where bridges come in.
+Exits, however, have fixed IP addresses and are trivial to block through blacklisting. Thus, for circumvention in countries with sophisticated censorship like China, we can't directly connect to them. That's where bridges come in.
 
 ## Bridges and obfuscation
 
