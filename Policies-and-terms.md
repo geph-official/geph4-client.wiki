@@ -54,9 +54,9 @@ The only two types of user data we store persistently are authentication credent
 For every user, we store a username, a `Argon2` hardened password hash, and the time at which the user was created. For example:
 
 ```
- id | username | pwdhash |        createtime
-----+----------+---------+---------------------------
- 51 | pwtest   | $arg... | 2018-06-29 12:34:28.72295
+ id | username | pwdhash |        createtime          |        last_login
+----+----------+---------+----------------------------+----------------------------
+ 51 | pwtest   | $arg... | 2019-12-29 12:34:28.72295  |  2022-12-23 17:58:30.9346
 ```
 
 ### Payment processing
