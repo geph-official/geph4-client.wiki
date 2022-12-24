@@ -35,7 +35,7 @@ We offer official customer support only via email to contact@geph.io
 
 We will never disclose to any third party any non-public information on our users, unless legally compelled to under the laws of the Republic of Estonia. Any such legal requests will be documented in as much detail as legally possible.
 
-**As of Nov 1, 2022, no such requests have ever been received.**
+**As of Dec 23, 2022, no such requests have ever been received.**
 
 We will not in any circumstance allow third parties direct "backdoor" access to our servers. We commit to moving to a different jurisdiction if compulsory backdoor access ever becomes possible in the Republic of Estonia.
 
@@ -61,29 +61,18 @@ For every user, we store a username, a `Argon2` hardened password hash, and the 
 
 ### Payment processing
 
-We use Paymentwall to process Alipay payments, and Stripe for all other payments. The following is what we store on our systems; please see the privacy policies of Stripe and Paymentwall for how they deal with your data.
-
-#### Subscriptions
-
-For each active subscription, we associate a username with an opaque Stripe subscription ID:
-
-```
- username | subscription
-----------+--------------
- pwtest   | .........
-```
+We use Stripe for card payments, ChangeNOW for cryptocurrency payments, and various 3rd-party providers for Alipay and Wechat payments. The following is what we store on our systems; please see the privacy policies of Stripe and ChangeNOW for how they deal with your data.
 
 #### Transaction history
 
-We store a list of all payment activity per user, which does not contain any information about the user's payment method:
+We store a list of all payment activity per user:
 
 ```
- invoiceid |     createtime      | paid | amount | currency |  id  | plan |     planexpiry
------------+---------------------+------+--------+----------+------+------+---------------------
-        74 | 2018-07-17 12:07:18 | t    |    500 | EUR      |    3 | plus | 2018-08-16 22:37:18
+ invoice_id | days | amount |      created_at     |        paid_at      | user_id | pay_method | metadata
+------------+------+--------+---------------------+---------------------+---------+--------------------------
+         74 |   30 |    500 | 2022-07-17 12:07:18 | 2022-07-17 12:10:18 |     3   |    stripe  |    Plus
 ```
-
-## What we NEVER store
+## What we **NEVER** store
 
 We never log any of the following information:
 
@@ -94,3 +83,5 @@ We never log any of the following information:
 - Connection statistics
 
 - IP addresses
+
+We *do* gather and store aggregate statistics, which is publicly viewable at https://is.gd/gephdash
