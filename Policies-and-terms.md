@@ -51,7 +51,7 @@ The only two types of user data we store persistently are authentication credent
 
 ### Authentication credentials
 
-For every user, we store a username, a `Argon2` hardened password hash, and the time at which the user was created. For example:
+For every user, we store a username, a `Argon2` hardened password hash, the time at which the user was created, and the time at which the user last logged in. For example:
 
 ```
  id | username | pwdhash |        createtime          |        last_login
