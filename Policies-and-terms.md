@@ -27,7 +27,7 @@ The terms shall be construed in accordance with and governed by the substantive 
 
 ## Customer support
 
-We offer official customer support only via email to contact@geph.io
+We offer official customer support only via email to support@geph.io
 
 ---
 
